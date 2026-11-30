@@ -1,0 +1,16 @@
+{
+  "name": "demo_loginSite_jenkins",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.6",
+    "@playwright/test": "^1.55.0",
+    "typescript": "^5.9.2"
+  }
+}
