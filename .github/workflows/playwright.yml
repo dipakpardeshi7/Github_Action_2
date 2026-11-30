@@ -3,6 +3,8 @@ name: Playwright Tests
 on:
   push:
   workflow_dispatch:
+  repository_dispatch:
+    types: [site_code_pushed]
 
 jobs:
   test:
